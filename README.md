@@ -39,12 +39,25 @@ wp-content/plugins/
 
 ## Лицензия
 
-GPL-2.0-or-later.
+[GPL-2.0-or-later](LICENSE), как принято для плагинов WordPress.
 
 ---
 
-## Автор
+## English
 
-Evgeny Fed
+A lightweight WordPress plugin with iPhone-style share buttons for VK, Telegram, MAX, Odnoklassniki and WhatsApp.
 
-GitHub: https://github.com/jekfev
+- 5 share buttons, each can be turned on or off in the admin panel.
+- Unique click counters per post and network (anonymous visitors via a random cookie ID, IPs stored only as an HMAC hash), plus compact click stats in the admin.
+- Icons are bundled locally: no CDN, no third-party JS, no external APIs.
+- Output via the PHP function `ios_social_share()` or the shortcode `[ios_social_share]`.
+
+**Install:** copy the `ios-social-share` folder to `wp-content/plugins/`, activate **iPhone Social Share Buttons**, then configure it in **Settings → iPhone Social Share**.
+
+License: [GPL-2.0-or-later](LICENSE).
+
+---
+
+## Автор · Author
+
+Evgeny Fed · [zhekasystema.ru](https://zhekasystema.ru) · GitHub: [zhekasystema](https://github.com/zhekasystema)
